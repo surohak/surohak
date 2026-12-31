@@ -10,4 +10,4 @@ I'm a Senior Frontend Engineer at [Toptal](https://www.toptal.com/), on the in-h
 
 TypeScript, React, Next.js, Vue, Nuxt, Canvas (Konva / Fabric), React Flow, GraphQL, React Native.
 
-[Portfolio](https://surhak.vercel.app/) · [LinkedIn](https://linkedin.com/in/surhak)
+[Portfolio](https://surenhakobyan.dev/) · [LinkedIn](https://linkedin.com/in/surhak)
