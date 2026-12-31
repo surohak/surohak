@@ -6,7 +6,7 @@ I'm a Senior Frontend Engineer at [Toptal](https://www.toptal.com/), on the in-h
 
 🚀 I founded [Inflyu](https://inflyu.com/), an AI creator OS (web + mobile): AI influencers, Creative Studio, image & video editors, Reel Studio, clone, plus API and MCP. I also built and launched the [Inflyu SDK](https://inflyu.com/sdk), a React and TypeScript image mask editor sold with source code. The hard part is not generation. It is identity that holds after the novelty wears off.
 
-🤖 I also build agentic tools that do real work. [career-agents](https://github.com/surohak/career-agents) is a Claude Code plugin that keeps LinkedIn, a CV and a personal website in sync, with read-only agents and human-approved writes. [autonomous-dev-agent](https://github.com/surohak/autonomous-dev-agent) takes a Jira or GitHub ticket, drives Cursor CLI, opens the merge request and reports in Telegram or Slack. loopkit is a Claude Code plugin with 17 skills that take a full-stack app from idea to launch, then health, support and analytics.
+🤖 I also build agentic tools that do real work. [career-agents](https://github.com/surohak/career-agents) is a Claude Code plugin that keeps LinkedIn, a CV and a personal website in sync, with read-only agents and human-approved writes. [autonomous-dev-agent](https://github.com/surohak/autonomous-dev-agent) takes a Jira or GitHub ticket, drives Cursor CLI, opens the merge request and reports in Telegram or Slack. AI Loopkit is a Claude Code plugin with 17 skills that take a full-stack app from idea to launch, then health, support and analytics.
 
 TypeScript, React, Next.js, Vue, Nuxt, Canvas (Konva / Fabric), React Flow, GraphQL, React Native.
 
